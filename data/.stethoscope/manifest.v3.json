@@ -1,10 +1,10 @@
 {
   "format": 3,
-  "generatedAt": "2026-12-01T00:22:31.669Z",
+  "generatedAt": "2026-12-02T00:19:37.138Z",
   "generator": {
     "actionVersion": "1.2.11",
     "integrationsVersion": "2.4.5",
-    "sourceSha": "683821f634127764c0024486b70a50f4ea98e3f8"
+    "sourceSha": "46bf1808ce059234ac37c23b62247cf14f8d373b"
   },
   "adapters": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "name": "last-fm",
-      "status": "succeeded"
+      "status": "failed"
     },
     {
       "name": "pocket-casts",
@@ -49,18 +49,20 @@
     }
   ],
   "v2Files": {
-    "last-fm-music/monthly/top-albums/2026/12.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "last-fm-music/monthly/top-artists/2026/12.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "last-fm-music/monthly/top-tracks/2026/12.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "last-fm-music/yearly/top-artists/2026.json": "7fadb4a6c66daac866d5594caf3d8bc58976ec00c728bd6ab9e196e0c7806dd6",
-    "pocket-casts-podcasts/daily/2026/12/01/listening-history.json": "02d0eda24b87fd32b736e92ada565db2b057e7774e76a829c2eab561cc0c21af",
-    "pocket-casts-podcasts/library.json": "b49b7ed88647b7b06a290df84851dff0098449f80ab70a3f4a9947a0fff87d84",
-    "rescuetime-time-tracking/api.json": "b0155751b68702f6367e4b19bf3f1d1ebff2cf73eeaccadd2b6310f6c6fbe129",
-    "rescuetime-time-tracking/daily/2026/12/01/top-categories.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "rescuetime-time-tracking/daily/2026/12/01/top-overview.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "rescuetime-time-tracking/summary/top-categories/days/2026/12.json": "d9bac0a14437375dcfecd96da082397b11708b14af291889d7015973e5c5369f",
-    "rescuetime-time-tracking/summary/top-categories/weeks/2026/1.json": "bf705ab280e220c53ad001367e26f89e60b7bfb5d4c5f73d964264f8739577fe",
-    "rescuetime-time-tracking/summary/top-overview/days/2026/12.json": "d9bac0a14437375dcfecd96da082397b11708b14af291889d7015973e5c5369f",
-    "rescuetime-time-tracking/summary/top-overview/weeks/2026/1.json": "8272efdd04ff218e84a64730c9650c116a4ec475f3331245a04e411002b758c9"
+    "pocket-casts-podcasts/daily/2026/12/02/listening-history.json": "02d0eda24b87fd32b736e92ada565db2b057e7774e76a829c2eab561cc0c21af",
+    "pocket-casts-podcasts/library.json": "c0d9467923a221d3508f05b850b4cb7bada28e55a543b8acba44f8a88e2a0d2d",
+    "rescuetime-time-tracking/api.json": "c924348531db8b84fae55b52ab4115f760318b7ebe60c8aa9aed120499c75dab",
+    "rescuetime-time-tracking/daily/2026/12/01/top-categories.json": "4cc76e1d22d06b85bbdaefba9fca4f747df316d336cbc0bfb84f27bbc99ea05d",
+    "rescuetime-time-tracking/daily/2026/12/01/top-overview.json": "b7c632ce53288b4223368a3888bf858b523a276ed3991d188f5800ec07e098c9",
+    "rescuetime-time-tracking/daily/2026/12/02/top-categories.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "rescuetime-time-tracking/daily/2026/12/02/top-overview.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "rescuetime-time-tracking/summary/top-categories/days/2026/12.json": "9e66c82abed0e72d3741bf1515cec3c2b1aba65fb9f19b7a29b1150b45656c9d",
+    "rescuetime-time-tracking/summary/top-categories/months/2026.json": "e9dc23360cfd119d181843cc394c06680a2fc96e7bd34d82e31a9cfa31421ccb",
+    "rescuetime-time-tracking/summary/top-categories/weeks/2026/49.json": "482c7d0d2d629cd9f0733506ec4bd0b16c7bf53db7c12ec0d718ae2aaf6f7ac8",
+    "rescuetime-time-tracking/summary/top-categories/years.json": "0b3adb5aa659e85603431445d8bdd504c942656b2e600fef33837426b9f98a05",
+    "rescuetime-time-tracking/summary/top-overview/days/2026/12.json": "9a690095b6644d6c2a047a7a94f4e5e98dcb31c3b64fb89d14c30c19c7b271ed",
+    "rescuetime-time-tracking/summary/top-overview/months/2026.json": "ffdbc19515dca0ed24087836115af052ecc502085c74fe726c5fce00052ac1cc",
+    "rescuetime-time-tracking/summary/top-overview/weeks/2026/49.json": "f447c4b7ad8738e8edb5f359fe8ff1b79a01203b161ba7fa03b02e4b844c706b",
+    "rescuetime-time-tracking/summary/top-overview/years.json": "9a62b299bf1188f0c0d041ffc22bd9b18455668d2f8dbc4b40451a9d3b30d79e"
   }
 }
